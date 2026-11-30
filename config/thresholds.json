@@ -79,12 +79,28 @@
       "label": "Échéance mensuelle des options"
     },
     {
+      "date": "2026-11-23",
+      "label": "Retour de Jensen Huang à la tête de Nvidia (+31 % sur la séance)"
+    },
+    {
       "date": "2026-11-26",
       "label": "Thanksgiving : bourse américaine fermée"
     },
     {
       "date": "2026-11-30",
       "label": "2e palier d'achat (stratégie paliers)"
+    },
+    {
+      "date": "2026-12-01",
+      "label": "Résultats Marvell et CrowdStrike"
+    },
+    {
+      "date": "2026-12-02",
+      "label": "Résultats Salesforce et Snowflake"
+    },
+    {
+      "date": "2026-12-04",
+      "label": "Rapport sur l'emploi américain (novembre) + rapport trimestriel (10-Q) de Nvidia"
     },
     {
       "date": "2026-12-08",
