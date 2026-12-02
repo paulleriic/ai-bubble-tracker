@@ -10,9 +10,9 @@
    "thesis": "Ceux qui financent leur capex avec leur cash survivent à tout scénario de crédit.",
    "kind": "strategy",
    "start": "2026-10-30",
-   "value": 9302.99,
-   "pnl": -697.01,
-   "pnl_pct": -0.0697,
+   "value": 9458.24,
+   "pnl": -541.76,
+   "pnl_pct": -0.05418,
    "max_drawdown": -0.17348
   },
   {
@@ -34,9 +34,9 @@
    "thesis": "Les solides font mieux que les endettés si le crédit se tend. Neutre au marché (bêta CRWV ≈ 2).",
    "kind": "strategy",
    "start": "2026-10-30",
-   "value": 8091.49,
-   "pnl": -1908.51,
-   "pnl_pct": -0.19085,
+   "value": 8022.87,
+   "pnl": -1977.13,
+   "pnl_pct": -0.19771,
    "max_drawdown": -0.27118
   },
   {
@@ -46,9 +46,9 @@
    "thesis": "Même cœur que « Leaders », avec un short Nasdaq-100 sur 40 % du montant (réassurance en quote-part).",
    "kind": "strategy",
    "start": "2026-10-30",
-   "value": 9398.63,
-   "pnl": -601.37,
-   "pnl_pct": -0.06014,
+   "value": 9472.71,
+   "pnl": -527.29,
+   "pnl_pct": -0.05273,
    "max_drawdown": -0.13357
   },
   {
@@ -58,9 +58,9 @@
    "thesis": "3 achats égaux à 1 mois d'intervalle : on renonce au meilleur prix pour éviter le pire timing.",
    "kind": "strategy",
    "start": "2026-10-30",
-   "value": 9770.43,
-   "pnl": -229.57,
-   "pnl_pct": -0.02296,
+   "value": 9880.61,
+   "pnl": -119.39,
+   "pnl_pct": -0.01194,
    "max_drawdown": -0.05822
   },
   {
@@ -70,9 +70,9 @@
    "thesis": "",
    "kind": "benchmark",
    "start": "2026-10-30",
-   "value": 9917.09,
-   "pnl": -82.91,
-   "pnl_pct": -0.00829,
+   "value": 10043.57,
+   "pnl": 43.57,
+   "pnl_pct": 0.00436,
    "max_drawdown": -0.07881
   },
   {
@@ -82,9 +82,9 @@
    "thesis": "",
    "kind": "benchmark",
    "start": "2026-10-30",
-   "value": 9760.9,
-   "pnl": -239.1,
-   "pnl_pct": -0.02391,
+   "value": 9963.83,
+   "pnl": -36.17,
+   "pnl_pct": -0.00362,
    "max_drawdown": -0.10512
   }
  ],
@@ -96,9 +96,9 @@
    "thesis": "Ceux qui financent leur capex avec leur cash survivent à tout scénario de crédit.",
    "kind": "strategy",
    "start": "2026-07-31",
-   "value": 9358.5,
-   "pnl": -641.5,
-   "pnl_pct": -0.06415,
+   "value": 9502.12,
+   "pnl": -497.88,
+   "pnl_pct": -0.04979,
    "max_drawdown": -0.27211
   },
   {
@@ -120,9 +120,9 @@
    "thesis": "Les solides font mieux que les endettés si le crédit se tend. Neutre au marché (bêta CRWV ≈ 2).",
    "kind": "strategy",
    "start": "2026-07-31",
-   "value": 9247.6,
-   "pnl": -752.4,
-   "pnl_pct": -0.07524,
+   "value": 9255.75,
+   "pnl": -744.25,
+   "pnl_pct": -0.07443,
    "max_drawdown": -0.29174
   },
   {
@@ -132,9 +132,9 @@
    "thesis": "Même cœur que « Leaders », avec un short Nasdaq-100 sur 40 % du montant (réassurance en quote-part).",
    "kind": "strategy",
    "start": "2026-07-31",
-   "value": 9319.43,
-   "pnl": -680.57,
-   "pnl_pct": -0.06806,
+   "value": 9379.08,
+   "pnl": -620.92,
+   "pnl_pct": -0.06209,
    "max_drawdown": -0.21123
   },
   {
@@ -144,9 +144,9 @@
    "thesis": "3 achats égaux à 1 mois d'intervalle : on renonce au meilleur prix pour éviter le pire timing.",
    "kind": "strategy",
    "start": "2026-07-31",
-   "value": 8967.15,
-   "pnl": -1032.85,
-   "pnl_pct": -0.10329,
+   "value": 9106.11,
+   "pnl": -893.89,
+   "pnl_pct": -0.08939,
    "max_drawdown": -0.27071
   },
   {
@@ -156,9 +156,9 @@
    "thesis": "",
    "kind": "benchmark",
    "start": "2026-07-31",
-   "value": 10283.07,
-   "pnl": 283.07,
-   "pnl_pct": 0.02831,
+   "value": 10414.21,
+   "pnl": 414.21,
+   "pnl_pct": 0.04142,
    "max_drawdown": -0.08833
   },
   {
@@ -168,9 +168,9 @@
    "thesis": "",
    "kind": "benchmark",
    "start": "2026-07-31",
-   "value": 10097.66,
-   "pnl": 97.66,
-   "pnl_pct": 0.00977,
+   "value": 10307.59,
+   "pnl": 307.59,
+   "pnl_pct": 0.03076,
    "max_drawdown": -0.18034
   }
  ],
@@ -219,7 +219,7 @@
    "indicator": "Pair trade (perte / capital)",
    "op": "<",
    "value": -0.1,
-   "current": -0.19085,
+   "current": -0.19771,
    "as_of": "2026-12-01",
    "triggered": true,
    "action": "Stop-loss : couper le pair trade",
