@@ -180,8 +180,8 @@
    "op": ">",
    "value": 350,
    "action": "Renforcer la couverture NAS100 et le short CoreWeave",
-   "current": 356.0,
-   "as_of": "2026-11-25",
+   "current": 384.87,
+   "as_of": "2026-12-04",
    "triggered": true,
    "id": "CDS 5 ans Oracle > 350"
   },
@@ -190,8 +190,8 @@
    "op": "<",
    "value": 220,
    "action": "Alléger la couverture, renforcer le cœur",
-   "current": 356.0,
-   "as_of": "2026-11-25",
+   "current": 384.87,
+   "as_of": "2026-12-04",
    "triggered": false,
    "id": "CDS 5 ans Oracle < 220"
   },
@@ -210,8 +210,8 @@
    "op": ">",
    "value": 80,
    "action": "Prudence sur les valeurs de croissance (effet duration)",
-   "current": 99.9,
-   "as_of": "2026-11-30",
+   "current": 100.0,
+   "as_of": "2026-12-04",
    "triggered": true,
    "id": "Proba hausse Fed 9 déc. > 80"
   },
@@ -301,15 +301,27 @@
   },
   {
    "date": "2026-12-04",
-   "label": "Rapport sur l'emploi américain (novembre) + rapport trimestriel (10-Q) de Nvidia"
+   "label": "Emploi américain de novembre (–6 000 postes) + Nvidia reporte son 10-Q (faiblesses de contrôle interne)"
   },
   {
    "date": "2026-12-08",
-   "label": "Résultats Oracle"
+   "label": "Fin du blocage de 180 jours des actions SpaceX"
   },
   {
    "date": "2026-12-09",
-   "label": "Résultats Broadcom + décision de la Fed"
+   "label": "Décision de la Fed + résultats Broadcom et Adobe + date limite du 10-Q de Nvidia"
+  },
+  {
+   "date": "2026-12-10",
+   "label": "Inflation américaine (CPI de novembre)"
+  },
+  {
+   "date": "2026-12-11",
+   "label": "Fin du financement du gouvernement américain"
+  },
+  {
+   "date": "2026-12-14",
+   "label": "Résultats Oracle (date attendue, non confirmée)"
   },
   {
    "date": "2026-12-30",
