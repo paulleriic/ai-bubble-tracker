@@ -22,9 +22,9 @@
    "thesis": "Électricité, réseaux et machines : nécessaires quel que soit le gagnant de l'IA.",
    "kind": "strategy",
    "start": "2026-10-30",
-   "value": 9744.49,
-   "pnl": -255.51,
-   "pnl_pct": -0.02555,
+   "value": 9711.15,
+   "pnl": -288.85,
+   "pnl_pct": -0.02889,
    "max_drawdown": -0.14419
   },
   {
@@ -82,8 +82,8 @@
    "thesis": "",
    "kind": "benchmark",
    "start": "2026-10-30",
-   "value": 9799.18,
-   "pnl": -200.82,
+   "value": 9799.19,
+   "pnl": -200.81,
    "pnl_pct": -0.02008,
    "max_drawdown": -0.10512
   }
@@ -108,9 +108,9 @@
    "thesis": "Électricité, réseaux et machines : nécessaires quel que soit le gagnant de l'IA.",
    "kind": "strategy",
    "start": "2026-07-31",
-   "value": 8909.08,
-   "pnl": -1090.92,
-   "pnl_pct": -0.10909,
+   "value": 8879.21,
+   "pnl": -1120.79,
+   "pnl_pct": -0.11208,
    "max_drawdown": -0.26269
   },
   {
@@ -132,8 +132,8 @@
    "thesis": "Même cœur que « Leaders », avec un short Nasdaq-100 sur 40 % du montant (réassurance en quote-part).",
    "kind": "strategy",
    "start": "2026-07-31",
-   "value": 8886.88,
-   "pnl": -1113.12,
+   "value": 8886.87,
+   "pnl": -1113.13,
    "pnl_pct": -0.11131,
    "max_drawdown": -0.21123
   },
@@ -168,8 +168,8 @@
    "thesis": "",
    "kind": "benchmark",
    "start": "2026-07-31",
-   "value": 10137.26,
-   "pnl": 137.26,
+   "value": 10137.27,
+   "pnl": 137.27,
    "pnl_pct": 0.01373,
    "max_drawdown": -0.18034
   }
