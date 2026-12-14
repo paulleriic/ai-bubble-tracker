@@ -19,7 +19,7 @@
       "action": "Risque de défaut élevé : surveiller la contagion (Oracle, Nvidia)"
     },
     {
-      "indicator": "Proba hausse Fed 9 déc.",
+      "indicator": "Proba hausse Fed 27 janv.",
       "op": ">",
       "value": 80,
       "action": "Prudence sur les valeurs de croissance (effet duration)"
@@ -108,11 +108,11 @@
     },
     {
       "date": "2026-12-09",
-      "label": "Décision de la Fed + résultats Broadcom et Adobe + date limite du 10-Q de Nvidia"
+      "label": "Fed +25 pb à 4-4,25 % + résultats Broadcom (CA IA +245 %) + 10-Q de Nvidia (amendes possibles à l'export)"
     },
     {
       "date": "2026-12-10",
-      "label": "Inflation américaine (CPI de novembre)"
+      "label": "Inflation américaine (CPI de novembre : 3,7 %, sous-jacente 2,9 %)"
     },
     {
       "date": "2026-12-11",
@@ -120,11 +120,31 @@
     },
     {
       "date": "2026-12-14",
-      "label": "Résultats Oracle (date attendue, non confirmée)"
+      "label": "Résultats Oracle (T2 2027, après la clôture, confirmé)"
+    },
+    {
+      "date": "2026-12-15",
+      "label": "Prix à la production américains (PPI de novembre)"
+    },
+    {
+      "date": "2026-12-16",
+      "label": "Ventes au détail américaines (novembre)"
+    },
+    {
+      "date": "2026-12-17",
+      "label": "Résultats Micron + décisions BCE et Banque d'Angleterre"
+    },
+    {
+      "date": "2026-12-18",
+      "label": "Décision de la Banque du Japon + échéance trimestrielle des options (quadruple witching)"
     },
     {
       "date": "2026-12-30",
       "label": "3e palier d'achat (stratégie paliers)"
+    },
+    {
+      "date": "2027-01-27",
+      "label": "Décision de la Fed (hausse attendue à environ 80 %)"
     }
   ]
 }
