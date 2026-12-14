@@ -10,9 +10,9 @@
    "thesis": "Ceux qui financent leur capex avec leur cash survivent à tout scénario de crédit.",
    "kind": "strategy",
    "start": "2026-10-30",
-   "value": 8411.7,
-   "pnl": -1588.3,
-   "pnl_pct": -0.15883,
+   "value": 8436.62,
+   "pnl": -1563.38,
+   "pnl_pct": -0.15634,
    "max_drawdown": -0.17785
   },
   {
@@ -34,9 +34,9 @@
    "thesis": "Les solides font mieux que les endettés si le crédit se tend. Neutre au marché (bêta CRWV ≈ 2).",
    "kind": "strategy",
    "start": "2026-10-30",
-   "value": 7441.46,
-   "pnl": -2558.54,
-   "pnl_pct": -0.25585,
+   "value": 7541.14,
+   "pnl": -2458.86,
+   "pnl_pct": -0.24589,
    "max_drawdown": -0.31218
   },
   {
@@ -46,9 +46,9 @@
    "thesis": "Même cœur que « Leaders », avec un short Nasdaq-100 sur 40 % du montant (réassurance en quote-part).",
    "kind": "strategy",
    "start": "2026-10-30",
-   "value": 8558.68,
-   "pnl": -1441.32,
-   "pnl_pct": -0.14413,
+   "value": 8583.6,
+   "pnl": -1416.4,
+   "pnl_pct": -0.14164,
    "max_drawdown": -0.1541
   },
   {
@@ -58,9 +58,9 @@
    "thesis": "3 achats égaux à 1 mois d'intervalle : on renonce au meilleur prix pour éviter le pire timing.",
    "kind": "strategy",
    "start": "2026-10-30",
-   "value": 9140.65,
-   "pnl": -859.35,
-   "pnl_pct": -0.08594,
+   "value": 9159.85,
+   "pnl": -840.15,
+   "pnl_pct": -0.08402,
    "max_drawdown": -0.0965
   },
   {
@@ -96,9 +96,9 @@
    "thesis": "Ceux qui financent leur capex avec leur cash survivent à tout scénario de crédit.",
    "kind": "strategy",
    "start": "2026-07-31",
-   "value": 8450.75,
-   "pnl": -1549.25,
-   "pnl_pct": -0.15492,
+   "value": 8476.96,
+   "pnl": -1523.04,
+   "pnl_pct": -0.1523,
    "max_drawdown": -0.27968
   },
   {
@@ -120,9 +120,9 @@
    "thesis": "Les solides font mieux que les endettés si le crédit se tend. Neutre au marché (bêta CRWV ≈ 2).",
    "kind": "strategy",
    "start": "2026-07-31",
-   "value": 8402.78,
-   "pnl": -1597.22,
-   "pnl_pct": -0.15972,
+   "value": 8507.61,
+   "pnl": -1492.39,
+   "pnl_pct": -0.14924,
    "max_drawdown": -0.31921
   },
   {
@@ -132,9 +132,9 @@
    "thesis": "Même cœur que « Leaders », avec un short Nasdaq-100 sur 40 % du montant (réassurance en quote-part).",
    "kind": "strategy",
    "start": "2026-07-31",
-   "value": 8464.8,
-   "pnl": -1535.2,
-   "pnl_pct": -0.15352,
+   "value": 8491.01,
+   "pnl": -1508.99,
+   "pnl_pct": -0.1509,
    "max_drawdown": -0.23447
   },
   {
@@ -144,9 +144,9 @@
    "thesis": "3 achats égaux à 1 mois d'intervalle : on renonce au meilleur prix pour éviter le pire timing.",
    "kind": "strategy",
    "start": "2026-07-31",
-   "value": 8103.63,
-   "pnl": -1896.37,
-   "pnl_pct": -0.18964,
+   "value": 8127.9,
+   "pnl": -1872.1,
+   "pnl_pct": -0.18721,
    "max_drawdown": -0.27755
   },
   {
@@ -219,7 +219,7 @@
    "indicator": "Pair trade (perte / capital)",
    "op": "<",
    "value": -0.1,
-   "current": -0.25585,
+   "current": -0.24589,
    "as_of": "2026-12-11",
    "triggered": true,
    "action": "Stop-loss : couper le pair trade",

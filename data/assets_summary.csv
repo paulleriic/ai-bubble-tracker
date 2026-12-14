@@ -1,5 +1,5 @@
 ticker,name,group,ccy,last,chg_1d,chg_1w,chg_1m,since_start,from_3m_high,from_52w_high
-NVDA,Nvidia,Leaders cash,USD,125.57,-0.05459,-0.16604,-0.25531,-0.38541,-0.47429,-0.47429
+NVDA,Nvidia,Leaders cash,USD,127.53,0.01561,-0.08126,-0.26476,-0.37581,-0.46609,-0.46609
 TSM,TSMC (ADR),Leaders cash,USD,330.97,0.02069,-0.07368,-0.1968,-0.18253,-0.31659,-0.31659
 GOOGL,Alphabet,Leaders cash,USD,268.85,-0.01151,-0.05723,-0.08312,-0.03853,-0.24203,-0.3309
 MSFT,Microsoft,Leaders cash,USD,439.91,-0.00383,-0.02242,-0.15422,-0.15549,-0.20698,-0.20698
