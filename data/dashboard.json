@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-11",
+ "as_of": "2026-12-15",
  "start": "2026-10-30",
  "capital_eur": 10000,
  "strategies": [
@@ -10,10 +10,10 @@
    "thesis": "Ceux qui financent leur capex avec leur cash survivent à tout scénario de crédit.",
    "kind": "strategy",
    "start": "2026-10-30",
-   "value": 8436.62,
-   "pnl": -1563.38,
-   "pnl_pct": -0.15634,
-   "max_drawdown": -0.17785
+   "value": 8222.26,
+   "pnl": -1777.74,
+   "pnl_pct": -0.17777,
+   "max_drawdown": -0.18611
   },
   {
    "id": "pelles",
@@ -22,9 +22,9 @@
    "thesis": "Électricité, réseaux et machines : nécessaires quel que soit le gagnant de l'IA.",
    "kind": "strategy",
    "start": "2026-10-30",
-   "value": 9456.53,
-   "pnl": -543.47,
-   "pnl_pct": -0.05435,
+   "value": 9400.48,
+   "pnl": -599.52,
+   "pnl_pct": -0.05995,
    "max_drawdown": -0.14419
   },
   {
@@ -34,9 +34,9 @@
    "thesis": "Les solides font mieux que les endettés si le crédit se tend. Neutre au marché (bêta CRWV ≈ 2).",
    "kind": "strategy",
    "start": "2026-10-30",
-   "value": 7541.14,
-   "pnl": -2458.86,
-   "pnl_pct": -0.24589,
+   "value": 7143.47,
+   "pnl": -2856.53,
+   "pnl_pct": -0.28565,
    "max_drawdown": -0.31218
   },
   {
@@ -46,10 +46,10 @@
    "thesis": "Même cœur que « Leaders », avec un short Nasdaq-100 sur 40 % du montant (réassurance en quote-part).",
    "kind": "strategy",
    "start": "2026-10-30",
-   "value": 8583.6,
-   "pnl": -1416.4,
-   "pnl_pct": -0.14164,
-   "max_drawdown": -0.1541
+   "value": 8404.75,
+   "pnl": -1595.25,
+   "pnl_pct": -0.15952,
+   "max_drawdown": -0.16816
   },
   {
    "id": "paliers",
@@ -58,10 +58,10 @@
    "thesis": "3 achats égaux à 1 mois d'intervalle : on renonce au meilleur prix pour éviter le pire timing.",
    "kind": "strategy",
    "start": "2026-10-30",
-   "value": 9159.85,
-   "pnl": -840.15,
-   "pnl_pct": -0.08402,
-   "max_drawdown": -0.0965
+   "value": 9007.58,
+   "pnl": -992.42,
+   "pnl_pct": -0.09924,
+   "max_drawdown": -0.10231
   },
   {
    "id": "bench_world",
@@ -70,9 +70,9 @@
    "thesis": "",
    "kind": "benchmark",
    "start": "2026-10-30",
-   "value": 9757.36,
-   "pnl": -242.64,
-   "pnl_pct": -0.02426,
+   "value": 9580.09,
+   "pnl": -419.91,
+   "pnl_pct": -0.04199,
    "max_drawdown": -0.07881
   },
   {
@@ -82,9 +82,9 @@
    "thesis": "",
    "kind": "benchmark",
    "start": "2026-10-30",
-   "value": 9632.55,
-   "pnl": -367.45,
-   "pnl_pct": -0.03675,
+   "value": 9543.77,
+   "pnl": -456.23,
+   "pnl_pct": -0.04562,
    "max_drawdown": -0.10512
   }
  ],
@@ -96,10 +96,10 @@
    "thesis": "Ceux qui financent leur capex avec leur cash survivent à tout scénario de crédit.",
    "kind": "strategy",
    "start": "2026-07-31",
-   "value": 8476.96,
-   "pnl": -1523.04,
-   "pnl_pct": -0.1523,
-   "max_drawdown": -0.27968
+   "value": 8252.0,
+   "pnl": -1748.0,
+   "pnl_pct": -0.1748,
+   "max_drawdown": -0.28716
   },
   {
    "id": "pelles",
@@ -108,9 +108,9 @@
    "thesis": "Électricité, réseaux et machines : nécessaires quel que soit le gagnant de l'IA.",
    "kind": "strategy",
    "start": "2026-07-31",
-   "value": 8654.44,
-   "pnl": -1345.56,
-   "pnl_pct": -0.13456,
+   "value": 8602.42,
+   "pnl": -1397.58,
+   "pnl_pct": -0.13976,
    "max_drawdown": -0.26269
   },
   {
@@ -120,10 +120,10 @@
    "thesis": "Les solides font mieux que les endettés si le crédit se tend. Neutre au marché (bêta CRWV ≈ 2).",
    "kind": "strategy",
    "start": "2026-07-31",
-   "value": 8507.61,
-   "pnl": -1492.39,
-   "pnl_pct": -0.14924,
-   "max_drawdown": -0.31921
+   "value": 8119.44,
+   "pnl": -1880.56,
+   "pnl_pct": -0.18806,
+   "max_drawdown": -0.31981
   },
   {
    "id": "hedged",
@@ -132,10 +132,10 @@
    "thesis": "Même cœur que « Leaders », avec un short Nasdaq-100 sur 40 % du montant (réassurance en quote-part).",
    "kind": "strategy",
    "start": "2026-07-31",
-   "value": 8491.01,
-   "pnl": -1508.99,
-   "pnl_pct": -0.1509,
-   "max_drawdown": -0.23447
+   "value": 8302.79,
+   "pnl": -1697.21,
+   "pnl_pct": -0.16972,
+   "max_drawdown": -0.24781
   },
   {
    "id": "paliers",
@@ -144,10 +144,10 @@
    "thesis": "3 achats égaux à 1 mois d'intervalle : on renonce au meilleur prix pour éviter le pire timing.",
    "kind": "strategy",
    "start": "2026-07-31",
-   "value": 8127.9,
-   "pnl": -1872.1,
-   "pnl_pct": -0.18721,
-   "max_drawdown": -0.27755
+   "value": 7915.42,
+   "pnl": -2084.58,
+   "pnl_pct": -0.20846,
+   "max_drawdown": -0.28499
   },
   {
    "id": "bench_world",
@@ -156,9 +156,9 @@
    "thesis": "",
    "kind": "benchmark",
    "start": "2026-07-31",
-   "value": 10117.44,
-   "pnl": 117.44,
-   "pnl_pct": 0.01174,
+   "value": 9933.63,
+   "pnl": -66.37,
+   "pnl_pct": -0.00664,
    "max_drawdown": -0.08833
   },
   {
@@ -168,9 +168,9 @@
    "thesis": "",
    "kind": "benchmark",
    "start": "2026-07-31",
-   "value": 9964.88,
-   "pnl": -35.12,
-   "pnl_pct": -0.00351,
+   "value": 9873.04,
+   "pnl": -126.96,
+   "pnl_pct": -0.0127,
    "max_drawdown": -0.18034
   }
  ],
@@ -219,8 +219,8 @@
    "indicator": "Pair trade (perte / capital)",
    "op": "<",
    "value": -0.1,
-   "current": -0.24589,
-   "as_of": "2026-12-11",
+   "current": -0.28565,
+   "as_of": "2026-12-15",
    "triggered": true,
    "action": "Stop-loss : couper le pair trade",
    "id": "Pair trade (perte / capital) < -0.1"
