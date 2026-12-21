@@ -180,8 +180,8 @@
    "op": ">",
    "value": 350,
    "action": "Renforcer la couverture NAS100 et le short CoreWeave",
-   "current": 420.0,
-   "as_of": "2026-12-08",
+   "current": 374.0,
+   "as_of": "2026-12-16",
    "triggered": true,
    "id": "CDS 5 ans Oracle > 350"
   },
@@ -190,8 +190,8 @@
    "op": "<",
    "value": 220,
    "action": "Alléger la couverture, renforcer le cœur",
-   "current": 420.0,
-   "as_of": "2026-12-08",
+   "current": 374.0,
+   "as_of": "2026-12-16",
    "triggered": false,
    "id": "CDS 5 ans Oracle < 220"
   },
@@ -200,9 +200,9 @@
    "op": ">",
    "value": 1200,
    "action": "Risque de défaut élevé : surveiller la contagion (Oracle, Nvidia)",
-   "current": 1314.0,
-   "as_of": "2026-11-25",
-   "triggered": true,
+   "current": 1160.5,
+   "as_of": "2026-12-18",
+   "triggered": false,
    "id": "CDS 5 ans CoreWeave > 1200"
   },
   {
@@ -210,8 +210,8 @@
    "op": ">",
    "value": 80,
    "action": "Prudence sur les valeurs de croissance (effet duration)",
-   "current": 82.7,
-   "as_of": "2026-12-11",
+   "current": 83.8,
+   "as_of": "2026-12-20",
    "triggered": true,
    "id": "Proba hausse Fed 27 janv. > 80"
   },
@@ -321,7 +321,7 @@
   },
   {
    "date": "2026-12-14",
-   "label": "Résultats Oracle (T2 2027, après la clôture, confirmé)"
+   "label": "Résultats Oracle (CA +38 %, carnet 638 Md$, flux de trésorerie –24,4 Md$) ; CoreWeave exclu du Nasdaq-100"
   },
   {
    "date": "2026-12-15",
@@ -333,19 +333,39 @@
   },
   {
    "date": "2026-12-17",
-   "label": "Résultats Micron + décisions BCE et Banque d'Angleterre"
+   "label": "Résultats Micron (63,6 Md$ de CA, prévision 68 Md$) + BCE +25 pb, Banque d'Angleterre stable"
   },
   {
    "date": "2026-12-18",
-   "label": "Décision de la Banque du Japon + échéance trimestrielle des options (quadruple witching)"
+   "label": "Banque du Japon +25 pb à 1,5 % + échéance trimestrielle des options"
+  },
+  {
+   "date": "2026-12-21",
+   "label": "Anthropic entre dans le Nasdaq-100 (CoreWeave en sort)"
+  },
+  {
+   "date": "2026-12-23",
+   "label": "PIB américain T3 (3e estimation) + inflation PCE de novembre"
+  },
+  {
+   "date": "2026-12-24",
+   "label": "Bourse américaine : clôture anticipée à 13 h (heure de New York)"
+  },
+  {
+   "date": "2026-12-25",
+   "label": "Noël : bourse américaine fermée"
   },
   {
    "date": "2026-12-30",
    "label": "3e palier d'achat (stratégie paliers)"
   },
   {
+   "date": "2027-01-10",
+   "label": "Fin de la trêve commerciale États-Unis–Chine"
+  },
+  {
    "date": "2027-01-27",
-   "label": "Décision de la Fed (hausse attendue à environ 80 %)"
+   "label": "Décision de la Fed (hausse attendue à environ 84 %)"
   }
  ]
 }
