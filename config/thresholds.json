@@ -140,11 +140,15 @@
     },
     {
       "date": "2026-12-21",
-      "label": "Anthropic entre dans le Nasdaq-100 (CoreWeave en sort)"
+      "label": "Anthropic entre dans le Nasdaq-100 (CoreWeave en sort) + la Chambre adopte la loi sur le contrôle des exportations de puces (331-0)"
+    },
+    {
+      "date": "2026-12-22",
+      "label": "S&P abaisse la note de Nvidia à AA- (perspective négative)"
     },
     {
       "date": "2026-12-23",
-      "label": "PIB américain T3 (3e estimation) + inflation PCE de novembre"
+      "label": "PIB américain T3 confirmé à 4,3 % + inflation PCE de novembre (sous-jacente 3,4 %)"
     },
     {
       "date": "2026-12-24",
@@ -159,12 +163,20 @@
       "label": "3e palier d'achat (stratégie paliers)"
     },
     {
+      "date": "2026-12-30",
+      "label": "Compte rendu de la réunion de la Fed des 8-9 décembre"
+    },
+    {
       "date": "2027-01-10",
       "label": "Fin de la trêve commerciale États-Unis–Chine"
     },
     {
       "date": "2027-01-27",
-      "label": "Décision de la Fed (hausse attendue à environ 84 %)"
+      "label": "Décision de la Fed (hausse attendue à environ 85 %)"
+    },
+    {
+      "date": "2027-01-28",
+      "label": "Inflation PCE de décembre"
     }
   ]
 }
