@@ -22,9 +22,9 @@
    "thesis": "Électricité, réseaux et machines : nécessaires quel que soit le gagnant de l'IA.",
    "kind": "strategy",
    "start": "2026-10-30",
-   "value": 10181.81,
-   "pnl": 181.81,
-   "pnl_pct": 0.01818,
+   "value": 10184.72,
+   "pnl": 184.72,
+   "pnl_pct": 0.01847,
    "max_drawdown": -0.14419
   },
   {
@@ -108,9 +108,9 @@
    "thesis": "Électricité, réseaux et machines : nécessaires quel que soit le gagnant de l'IA.",
    "kind": "strategy",
    "start": "2026-07-31",
-   "value": 9309.09,
-   "pnl": -690.91,
-   "pnl_pct": -0.06909,
+   "value": 9311.7,
+   "pnl": -688.3,
+   "pnl_pct": -0.06883,
    "max_drawdown": -0.26269
   },
   {
